@@ -1,12 +1,13 @@
 
-    ### # /*1*/
+### 1 猜猜我是什么颜色
+     <1  
         /*.B {color: red;}
         .A {color: blue;}*/
 
         <!--<p class="B A">Quanzikeji.com</p>-->
         <!-- blue -->
 
-    ### /*2*/
+    <2
         /*.box {color: blue;}
         span#span {color: black;}
         #span {color: red;}
@@ -15,9 +16,9 @@
         <!--<div class="box">
             <span id="span" style="color:blue;">猜猜我是什么颜色</span>
         </div>-->
-        <!-- red --> 
+        <!-- red -->
 
-    ### /*3*/
+     <3
         .box {color: blue;}
         span#span {color: black;}
         .box span{color:red;}
@@ -27,7 +28,7 @@
         </div>
         <!-- black -->
 
-   ### /*4*/
+### 2
         .contract-choose-wrap>li .choose-input-wrap{width:14px;height:14px;border:1px solid #d1e4ff;margin-right:5px;position:relative;display:inline-block;margin-top:15px;}
         .contract-choose-wrap>li .choose-input-text{display:inline-block;}
         .contract-choose-wrap>li input{width:14px;height:14px;top:0;left:0;position:absolute;opacity:0}
@@ -39,8 +40,7 @@
             </div>
         -->
 
-  ###  /*5*/
-        /*定义滚动条高宽及背景 高宽分别对应横竖滚动条的尺寸*/
+###  3  定义滚动条高宽及背景 高宽分别对应横竖滚动条的尺寸
         /*::-webkit-scrollbar {
             width: 8px;
             height: 8px;
@@ -59,9 +59,7 @@
             background-color: #bfc3c6;
         }*/ 
        
-
-    ### /*6*/ 
-    //localStorage实现浏览器内多个标签页之间的通信
+### 4 localStorage实现浏览器内多个标签页之间的通信
     <!--第1个窗口代码  -->
     <a href="5_story2.html" class="head_inner_wrap" data-change="change1"></a>
     
@@ -77,7 +75,7 @@
         //获取后执行的代码
     }
 
-    ### /*7*/
+### 5
     <1、什么是js事件冒泡？
     在一个对象上触发某类事件（比如单击onclick事件），如果此对象定义了此事件的处理程序，那么此事件就会对这个处理程序，如果没有定义此事件处理程序或者事件返回true，那么这个时间会像这个对象的父级对象传播，从里到外，直至它被处理（父级对象所有同类时间都将被激活），或者它到达了对象层次的最顶层，即document对象（有些浏览器是window）。
 
@@ -101,11 +99,10 @@
         }
     </code>
 
-    ### /*7*/
+### 6
     //alert(1 && 2);
 
-
-    ### /*8*/
+### 7
     function car() {
         var wheel = 3;
         this.wheel = 4;
@@ -116,8 +113,7 @@
     var car1 = new car();
     //alert(car1.getWheel());
 
-    ### /*9*/
-    //水仙花数
+### 8 水仙花数
     //打印出所有三位数的“水仙花数”，所谓“水仙花数”是指一个三位数，其各位数字立方和等于该数本身。例如：153是一个“水仙花数”，因为153=13＋53＋33。
     var a=[];
     for (i = 100; i < 1000; i++) {
@@ -131,8 +127,7 @@
     }
     alert(a);
 
-    ### /*10*/ 
-    //设计并撰写出OOP的JS代码，并体现出继承关系
+### 9 设计并撰写出OOP的JS代码，并体现出继承关系
     //每一位健全人都是“会说话”的，老师和学生同样如此。如：上课铃声响过后，老师会说“同学们好”，而学生们会说“老师好”。不过，不同的是，老师“去学校”是“教书育人”，而学生“去学校”是“学习知识，实现理想”。 请以本题给出的人、老师、学生之间的关系为题，设计并撰写出OOP的JS代码，并体现出继承关系
     function People() {
         this.say = function (msg) {
@@ -169,8 +164,7 @@
     };
     show();
 
-    ### /*11*/  
-    //checkbox判断
+### 10 checkbox判断
     setInterval(function () {
         $(".choose-input-wrap>input[type='checkbox']").each(function () {
             if ($(this).is(":checked")) {
@@ -182,16 +176,13 @@
         });
     }, 500)
 
-
-    ### /*12*/
-    //十六进制无符号数转换为十进制有符号数
+### 11 十六进制无符号数转换为十进制有符号数
     var num = (parseInt("0xFFFFFBF0", 16) << 0).toString(10);
     console.log(num);
     //"<<"左移运算符 可以将无符号转换为有符号
     //">>>"右移运算符 可以将有符号转换为无符号
 
-    ### /*13*/
-    //echarts图表点击跳转  
+### 12 echarts图表点击跳转  
                 myChart.on('click', function (param){  
                     var name=param.name;  
                     if(name=="用户数"){  
@@ -206,10 +197,7 @@
                 });  
                 myChart.on('click',eConsole);
 
-     /*14*/
-     /*15*/
-     /*16*/
-     /*17*/
-     /*18*/
-     /*19*/
-     /*20*/
+### 13
+### 14
+### 15
+### 16
