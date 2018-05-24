@@ -20,7 +20,7 @@ JS : https://developer.mozilla.org/zh-CN/docs/Web/JavaScript
 ### 1> TwinHelix ： https://www.twinhelix.com/javascript/dragresize/demo/
  visualops：https://ide.visualops.io/workspace/a2a24481-6def-4bc3-a724-3e39a12e05ea
 <br>账号： outcast46@gmail.com  密码： 123456789
-### # 2>[拖拽排序插件sortable.js](https://www.cnblogs.com/xiangsj/p/6628003.html)
+### 2>[拖拽排序插件sortable.js](https://www.cnblogs.com/xiangsj/p/6628003.html)
 ### 属性
     group：string or array
     sort：boolean 定义是否列表单元是否可以在列表容器内进行拖拽排序；
