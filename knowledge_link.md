@@ -17,11 +17,11 @@ D3.js中文版api-接口文档
 JS : https://developer.mozilla.org/zh-CN/docs/Web/JavaScript
 
 ### 5---拖拽和拉伸
-1> TwinHelix ： https://www.twinhelix.com/javascript/dragresize/demo/
+### 1> TwinHelix ： https://www.twinhelix.com/javascript/dragresize/demo/
  visualops：https://ide.visualops.io/workspace/a2a24481-6def-4bc3-a724-3e39a12e05ea
-账号： outcast46@gmail.com  密码： 123456789
-2>[拖拽排序插件sortable.js](https://www.cnblogs.com/xiangsj/p/6628003.html)
-属性
+<br>账号： outcast46@gmail.com  密码： 123456789
+### # 2>[拖拽排序插件sortable.js](https://www.cnblogs.com/xiangsj/p/6628003.html)
+### 属性
     group：string or array
     sort：boolean 定义是否列表单元是否可以在列表容器内进行拖拽排序；
     delay：number 定义鼠标选中列表单元可以开始拖动的延迟时间；
@@ -35,7 +35,7 @@ JS : https://developer.mozilla.org/zh-CN/docs/Web/JavaScript
     forceFallback：boolean 如果设置为true时，将不使用原生的html5的拖放，可以修改一些拖放中元素的样式等；
     fallbackClass：string 当forceFallback设置为true时，拖放过程中鼠标附着单元的样式；
     scroll：boolean 默认为true，当排序的容器是个可滚动的区域，拖放可以引起区域滚动
-事件：
+### 事件：
     onChoose：function 列表单元被选中的回调函数
     onStart：function 列表单元拖动开始的回调函数
     onEnd：function 列表单元拖放结束后的回调函数
@@ -45,17 +45,16 @@ JS : https://developer.mozilla.org/zh-CN/docs/Web/JavaScript
     onFilter：function 试图选中一个被filter过滤的列表单元的回调函数
     onMove：function 当移动列表单元在一个列表容器中或者多个列表容器中的回调函数
     onClone：function 当创建一个列表单元副本的时候的回调函数
+### 事件对象：
+    事件对象在各个函数中略有不同，可通过输出对象查看对象的属性，下面简单列举几个：
+    to：HTMLElement--移动到列表容器
+    from：HTMLElement--来源的列表容器
+    item：HTMLElement--被移动的列表单元
+    clone：HTMLElement--副本的列表单元
+    oldIndex：number/undefined--在列表容器中的原序号
+    newIndex：number/undefined--在列表容器中的新序号
 
-事件对象：
-事件对象在各个函数中略有不同，可通过输出对象查看对象的属性，下面简单列举几个：
-to：HTMLElement--移动到列表容器
-from：HTMLElement--来源的列表容器
-item：HTMLElement--被移动的列表单元
-clone：HTMLElement--副本的列表单元
-oldIndex：number/undefined--在列表容器中的原序号
-newIndex：number/undefined--在列表容器中的新序号
-
-方法
+### 方法
     option(name[,value])
     获得或者设置项参数，使用方法类似于jQuery用法，没有第二个参数为获得option中第一个参数所对应的值，有第二个参数时，将重新赋给第一个参数所对应的值；
     closest
