@@ -1,4 +1,6 @@
 # 网址
+### 通用
+1.好设计网http://hao.shejidaren.com/
 
 ### 1---JavaScript操作SVG的一些知识
 http://blog.iderzheng.com/something-about-svg-with-javascript/
