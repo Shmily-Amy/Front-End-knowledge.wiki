@@ -197,19 +197,10 @@
                 });  
                 myChart.on('click',eConsole);
 
-### 13JavaScript的定义 
-JavaScript是一种专门为与网页交互而设计的脚本语言。有下列三部分组成 
-①ECMAScript，提供核心语言功能 
-②文档对象模型（DOM），提供访问与操作网页内容的方法与接口 
-③浏览器对象模型（BOM），提供与浏览器交互的方法与接口
-### 14在HTML中使用javascript 
-<script>元素 
-属性：async（异步），表示应该立即下载脚本；async = “async” 
-defer（延迟），表示脚本可以延迟到文档完全被解析和显示之后再执行,defer = “defer” 
-只要不存在async和defer属性，浏览器都会按照script元素在页面出现的先后顺序依次进行解析。
-### 15ECMAScript基本数据类型 
-Undefined、Null、Boolean、String、Number、Object
-### 16https://blog.csdn.net/qq_30604453/article/details/78079643?locationNum=4&fps=1
+### 13 https://blog.csdn.net/qq_30604453/article/details/78079643?locationNum=4&fps=1
+### 14 
+### 15
+### 16 
 ### 17
 ### 18
 ### 19
