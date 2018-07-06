@@ -463,3 +463,32 @@
 // b = 5;
 // a = b;
 // //在非严格模式中，未声明变量默认为全局变量，可以在全局环境中通过this访问。 严格模式取消了默认this全局变量，因此在函数foo外访问会报错。
+
+// 14 一只母牛，第二年底生一只母牛和一只公牛，第三年底生一只母牛 ，第五年开始母牛会死。公牛也只能活四年。请问一个农场开始只有一只刚出生的母牛，N年后一共有多少只牛。请写一个函数输出结果,用递归和非递归两种方法来实现.
+function cowrecursion($i)  
+{  
+    if ($i == 1) //如果是第一年，则1头牛。   
+    {  
+        return 1;  
+    }  
+    else if ($i == 2)  
+    {  
+        return 2 + cowrecursion(1); //第一母牛和儿子们+第二母牛第一年        
+    }  
+    else if ($i == 3)  
+    {  
+        return 2 + cowrecursion(2) +  cowrecursion(1); //第一母牛和儿子们+第二母牛第二年 +第三母牛第一年  
+    }  
+    else if ($i ==4)  
+    {  
+        return 2 + cowrecursion(3) +  cowrecursion(2);  //第一母牛和儿子们+第二母牛第三年 +第三母牛第二年  
+    }  
+    // else if ($i == 5)  
+    // {          
+        // return cowrecursion(4) +  cowrecursion(3);    //第一母牛死了。公牛也死了。第二母牛第四年 +第三母牛第三年          
+    // }  
+    else if ($i >= 5)  
+    {  
+        return cowrecursion($i-1) +  cowrecursion($i-2);    
+    }  
+}
